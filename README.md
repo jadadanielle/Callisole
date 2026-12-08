@@ -1,10 +1,15 @@
-# Callisole for HighLevel AI Studio
+# Callisole
 
-This overlay is for a new React (Vite) project connected using AI Studio Git Sync.
+The Callisole marketing site includes the homepage, animated portfolio, services carousel, and project planner.
 
-1. In AI Studio, create a new React (Vite) project. Open More → Git → GitHub, connect, and confirm Automatic Pull is enabled.
-2. Clone the private repository that AI Studio creates. Extract index.html, src/, and public/ from this archive into the repository root. Keep the generated package.json, lockfile, and Vite configuration.
-3. Commit and push to the connected branch. In AI Studio, use More → Git → Pull now if needed, then refresh Preview.
-4. Check the homepage, Selected Work, service carousel, and inquiry links before publishing. The existing Start a Project link goes to https://callisole.com/contact.
+## Run locally
 
-HighLevel guide: https://help.gohighlevel.com/support/solutions/articles/155000009214-how-to-use-git-sync-in-ai-studio
+Use Node.js 22.12 or later. Run `npm ci` and then `npm run dev`. Run `npm run build` to generate static files in `dist/`.
+
+## GoHighLevel AI Studio
+
+Create a React (Vite) project in AI Studio and connect it to GitHub using **More → Git → GitHub**. AI Studio creates its own connected repository. Copy `index.html`, `src/`, and `public/` into that repository, keeping the scaffold's package files and Vite configuration. Push to the branch AI Studio follows and open its preview.
+
+The Start a Project links use the live intake at https://callisole.com/contact.
+
+[HighLevel Git Sync guide](https://help.gohighlevel.com/support/solutions/articles/155000009214-how-to-use-git-sync-in-ai-studio)
